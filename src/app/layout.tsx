@@ -3,9 +3,9 @@ import "./globals.css";
 import Link from "next/link";
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://movelo-pi.vercel.app";
-const TITLE = "Movelo — You move in. We handle the rest.";
+const TITLE = "Settle & Style — You move in. We handle the rest.";
 const DESCRIPTION =
-  "Movelo bundles cleaning, packers & movers, furniture assembly, electrical, plumbing and full home setup into one coordinated move-in experience in Pune.";
+  "Settle & Style bundles cleaning, packers & movers, furniture assembly, electrical, plumbing and full home setup into one coordinated move-in experience in Pune.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     title: TITLE,
     description: DESCRIPTION,
     url: BASE_URL,
-    siteName: "Movelo",
+    siteName: "Settle & Style",
     locale: "en_IN",
     type: "website",
   },
@@ -35,7 +35,7 @@ export default function RootLayout({
         <header className="border-b border-black/5 bg-cream/80 backdrop-blur sticky top-0 z-40">
           <div className="mx-auto max-w-6xl px-5 h-16 flex items-center justify-between">
             <Link href="/" className="font-semibold text-lg tracking-tight">
-              move<span className="text-terracotta">lo</span>
+              Settle &amp; <span className="text-terracotta">Style</span>
             </Link>
             <nav className="hidden sm:flex items-center gap-6 text-sm font-medium">
               <Link href="/services" className="hover:text-terracotta">Services</Link>
@@ -55,7 +55,7 @@ export default function RootLayout({
         <footer className="border-t border-black/5 mt-24">
           <div className="mx-auto max-w-6xl px-5 py-10 text-sm text-charcoal/60 flex flex-col sm:flex-row justify-between gap-4">
             <div>
-              <div className="font-semibold text-charcoal mb-1">movelo</div>
+              <div className="font-semibold text-charcoal mb-1">Settle &amp; Style</div>
               Pune, Maharashtra · you move in, we handle the rest.
             </div>
             <div className="flex gap-6">

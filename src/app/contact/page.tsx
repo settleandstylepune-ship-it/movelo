@@ -1,4 +1,4 @@
-export const metadata = { title: "Contact — Movelo" };
+export const metadata = { title: "Contact — Settle & Style" };
 
 export default function ContactPage() {
   return (

@@ -1,6 +1,6 @@
 import BookingForm from "./BookingForm";
 
-export const metadata = { title: "Book your home setup — Movelo" };
+export const metadata = { title: "Book your home setup — Settle & Style" };
 
 export default function BookPage() {
   return (

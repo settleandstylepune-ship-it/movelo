@@ -1,4 +1,4 @@
-export const metadata = { title: "Terms of Service — Movelo" };
+export const metadata = { title: "Terms of Service — Settle & Style" };
 
 export default function TermsPage() {
   return (
@@ -6,11 +6,11 @@ export default function TermsPage() {
       <h1 className="text-3xl font-semibold tracking-tight mb-2">Terms of Service</h1>
       <p className="text-charcoal/50 text-sm mb-10">Last updated: December 2026</p>
 
-      <h2>1. What Movelo does</h2>
+      <h2>1. What Settle & Style does</h2>
       <p>
-        Movelo is a coordination platform. We connect customers with independent, verified vendor partners who
+        Settle & Style is a coordination platform. We connect customers with independent, verified vendor partners who
         perform home-setup and relocation services (cleaning, packing &amp; moving, installation, and related
-        work) in Pune, Maharashtra. Movelo itself does not directly perform most on-site services — vendor
+        work) in Pune, Maharashtra. Settle & Style itself does not directly perform most on-site services — vendor
         partners do, under our coordination and quality standards.
       </p>
 
@@ -32,7 +32,7 @@ export default function TermsPage() {
       <p>
         All service work is carried out by independent vendor partners who are part of our verified network.
         While we vet and coordinate our partners, the direct service relationship for on-site work is fulfilled
-        by the assigned partner under Movelo&apos;s coordination.
+        by the assigned partner under Settle & Style&apos;s coordination.
       </p>
 
       <h2>5. Customer responsibilities</h2>

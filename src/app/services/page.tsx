@@ -23,7 +23,7 @@ const categories = [
   },
 ];
 
-export const metadata = { title: "All services — Movelo" };
+export const metadata = { title: "All services — Settle & Style" };
 
 export default function ServicesPage() {
   return (

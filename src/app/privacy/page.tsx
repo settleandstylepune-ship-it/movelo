@@ -1,4 +1,4 @@
-export const metadata = { title: "Privacy Policy — Movelo" };
+export const metadata = { title: "Privacy Policy — Settle & Style" };
 
 export default function PrivacyPage() {
   return (
@@ -8,7 +8,7 @@ export default function PrivacyPage() {
 
       <h2>1. Who we are</h2>
       <p>
-        Movelo (&quot;we&quot;, &quot;us&quot;) is a home-setup and relocation services platform operating in
+        Settle & Style (&quot;we&quot;, &quot;us&quot;) is a home-setup and relocation services platform operating in
         Pune, Maharashtra, India. We coordinate independent service-provider partners (vendors) to deliver
         cleaning, packing &amp; moving, installation and home-setup services on your behalf.
       </p>

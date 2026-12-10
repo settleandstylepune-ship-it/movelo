@@ -32,7 +32,7 @@ export default function AdminLoginPage() {
         onSubmit={handleSubmit}
         className="w-full max-w-sm rounded-2xl border border-black/5 bg-white p-8"
       >
-        <h1 className="text-xl font-semibold mb-1">Movelo Admin</h1>
+        <h1 className="text-xl font-semibold mb-1">Settle & Style Admin</h1>
         <p className="text-sm text-charcoal/60 mb-6">Sign in to the CRM</p>
 
         {error && (

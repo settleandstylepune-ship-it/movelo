@@ -1,6 +1,6 @@
 import PartnerForm from "./PartnerForm";
 
-export const metadata = { title: "Become a partner — Movelo" };
+export const metadata = { title: "Become a partner — Settle & Style" };
 
 const benefits = [
   { title: "Steady job flow", body: "We bring you customers — no marketing spend, no lead-gen hassle." },
@@ -12,7 +12,7 @@ export default function PartnerPage() {
   return (
     <main className="mx-auto max-w-5xl px-5 py-14">
       <div className="max-w-2xl mb-12">
-        <h1 className="text-3xl font-semibold tracking-tight mb-3">Become a Movelo partner</h1>
+        <h1 className="text-3xl font-semibold tracking-tight mb-3">Become a Settle & Style partner</h1>
         <p className="text-charcoal/60">
           We're building a verified network of cleaning, moving, installation and home-setup
           professionals across Pune. Join as a vendor partner and get steady, qualified jobs sent

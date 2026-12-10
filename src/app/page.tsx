@@ -75,7 +75,7 @@ export default function Home() {
       </section>
 
       <section className="mx-auto max-w-6xl px-5 py-16 border-t border-black/5">
-        <h2 className="text-2xl font-semibold mb-6">Why Movelo</h2>
+        <h2 className="text-2xl font-semibold mb-6">Why Settle & Style</h2>
         <div className="grid sm:grid-cols-3 gap-6 text-sm">
           <div>
             <h3 className="font-semibold mb-1">One coordinator, not five vendors</h3>

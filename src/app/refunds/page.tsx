@@ -1,4 +1,4 @@
-export const metadata = { title: "Cancellation & Refunds Policy — Movelo" };
+export const metadata = { title: "Cancellation & Refunds Policy — Settle & Style" };
 
 export default function RefundsPage() {
   return (
