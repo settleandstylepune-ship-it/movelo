@@ -3,7 +3,7 @@ import "./globals.css";
 import Link from "next/link";
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://movelo-pi.vercel.app";
-const TITLE = "Settle & Style — You move in. We handle the rest.";
+const TITLE = "Settle & Style — You move in. We make it home.";
 const DESCRIPTION =
   "Settle & Style bundles cleaning, packers & movers, furniture assembly, electrical, plumbing and full home setup into one coordinated move-in experience in Pune.";
 
@@ -39,8 +39,9 @@ export default function RootLayout({
             </Link>
             <nav className="hidden sm:flex items-center gap-6 text-sm font-medium">
               <Link href="/services" className="hover:text-terracotta">Services</Link>
-              <Link href="/services#packages" className="hover:text-terracotta">Packages</Link>
+              <Link href="/packages" className="hover:text-terracotta">Packages</Link>
               <Link href="/#how-it-works" className="hover:text-terracotta">How it works</Link>
+              <Link href="/about" className="hover:text-terracotta">About</Link>
               <Link href="/partner" className="hover:text-terracotta">Become a partner</Link>
             </nav>
             <Link
@@ -53,16 +54,27 @@ export default function RootLayout({
         </header>
         {children}
         <footer className="border-t border-black/5 mt-24">
-          <div className="mx-auto max-w-6xl px-5 py-10 text-sm text-charcoal/60 flex flex-col sm:flex-row justify-between gap-4">
-            <div>
+          <div className="mx-auto max-w-6xl px-5 py-10 text-sm text-charcoal/60 grid sm:grid-cols-4 gap-8">
+            <div className="sm:col-span-1">
               <div className="font-semibold text-charcoal mb-1">Settle &amp; Style</div>
-              Pune, Maharashtra · you move in, we handle the rest.
+              Pune, Maharashtra · you move in, we make it home.
             </div>
-            <div className="flex gap-6">
-              <Link href="/privacy">Privacy</Link>
-              <Link href="/terms">Terms</Link>
-              <Link href="/refunds">Cancellation &amp; Refunds</Link>
-              <Link href="/contact">Contact</Link>
+            <div className="flex flex-col gap-2">
+              <Link href="/services" className="hover:text-terracotta">Services</Link>
+              <Link href="/packages" className="hover:text-terracotta">Packages</Link>
+              <Link href="/service-areas" className="hover:text-terracotta">Service areas</Link>
+              <Link href="/partner" className="hover:text-terracotta">Become a partner</Link>
+            </div>
+            <div className="flex flex-col gap-2">
+              <Link href="/about" className="hover:text-terracotta">About us</Link>
+              <Link href="/faqs" className="hover:text-terracotta">FAQs</Link>
+              <Link href="/testimonials" className="hover:text-terracotta">Customer stories</Link>
+              <Link href="/contact" className="hover:text-terracotta">Contact</Link>
+            </div>
+            <div className="flex flex-col gap-2">
+              <Link href="/privacy" className="hover:text-terracotta">Privacy</Link>
+              <Link href="/terms" className="hover:text-terracotta">Terms</Link>
+              <Link href="/refunds" className="hover:text-terracotta">Cancellation &amp; Refunds</Link>
             </div>
           </div>
         </footer>
