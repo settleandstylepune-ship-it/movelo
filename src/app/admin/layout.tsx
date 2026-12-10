@@ -25,9 +25,13 @@ export default async function AdminLayout({ children }: { children: React.ReactN
       <div className="flex">
         <aside className="w-56 border-r border-black/5 min-h-screen p-5 hidden sm:block">
           <div className="font-semibold mb-8">
-            move<span className="text-terracotta">lo</span> <span className="text-xs font-normal text-charcoal/40">admin</span>
+            Settle &amp; <span className="text-terracotta">Style</span>{" "}
+            <span className="text-xs font-normal text-charcoal/40 block">admin</span>
           </div>
           <nav className="space-y-1 text-sm">
+            <Link href="/admin" className="block rounded-lg px-3 py-2 hover:bg-black/5 font-medium">
+              Dashboard
+            </Link>
             <Link href="/admin/leads" className="block rounded-lg px-3 py-2 hover:bg-black/5 font-medium">
               Leads
             </Link>
