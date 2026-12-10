@@ -59,7 +59,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 py-16 border-t border-black/5">
+      <section id="how-it-works" className="mx-auto max-w-6xl px-5 py-16 border-t border-black/5 scroll-mt-20">
         <h2 className="text-2xl font-semibold mb-10">How it works</h2>
         <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-8">
           {steps.map((step, i) => (

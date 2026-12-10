@@ -32,6 +32,31 @@ export default function ServicesPage() {
       <p className="text-charcoal/60 mb-10">
         Book individually, or let us put together a custom or complete home setup package for you.
       </p>
+
+      <section id="packages" className="mb-14 scroll-mt-20">
+        <h2 className="text-xl font-semibold mb-6">Three ways to book</h2>
+        <div className="grid sm:grid-cols-3 gap-5">
+          <div className="rounded-2xl border border-black/5 bg-white p-6">
+            <h3 className="font-semibold mb-2">Individual services</h3>
+            <p className="text-sm text-charcoal/60">
+              Just need one thing done — deep cleaning, an AC install, furniture assembly? Book it on its own, no bundle required.
+            </p>
+          </div>
+          <div className="rounded-2xl border-2 border-terracotta bg-white p-6">
+            <h3 className="font-semibold mb-2">Custom home setup</h3>
+            <p className="text-sm text-charcoal/60">
+              Pick the mix of services your move needs. We quote them together and coordinate every vendor as one job.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-black/5 bg-white p-6">
+            <h3 className="font-semibold mb-2">Complete move-in package</h3>
+            <p className="text-sm text-charcoal/60">
+              Everything — cleaning, move, assembly, installs, setup — handled end to end so you walk into a finished home.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <div className="grid sm:grid-cols-2 gap-8">
         {categories.map((cat) => (
           <div key={cat.name} className="rounded-2xl border border-black/5 bg-white p-6">

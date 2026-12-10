@@ -2,10 +2,28 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Link from "next/link";
 
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://movelo-pi.vercel.app";
+const TITLE = "Movelo — You move in. We handle the rest.";
+const DESCRIPTION =
+  "Movelo bundles cleaning, packers & movers, furniture assembly, electrical, plumbing and full home setup into one coordinated move-in experience in Pune.";
+
 export const metadata: Metadata = {
-  title: "Movelo — You move in. We handle the rest.",
-  description:
-    "Movelo bundles cleaning, packers & movers, furniture assembly, electrical, plumbing and full home setup into one coordinated move-in experience in Pune.",
+  metadataBase: new URL(BASE_URL),
+  title: { default: TITLE, template: "%s" },
+  description: DESCRIPTION,
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: BASE_URL,
+    siteName: "Movelo",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: TITLE,
+    description: DESCRIPTION,
+  },
 };
 
 export default function RootLayout({
@@ -21,8 +39,8 @@ export default function RootLayout({
             </Link>
             <nav className="hidden sm:flex items-center gap-6 text-sm font-medium">
               <Link href="/services" className="hover:text-terracotta">Services</Link>
-              <Link href="/packages" className="hover:text-terracotta">Packages</Link>
-              <Link href="/how-it-works" className="hover:text-terracotta">How it works</Link>
+              <Link href="/services#packages" className="hover:text-terracotta">Packages</Link>
+              <Link href="/#how-it-works" className="hover:text-terracotta">How it works</Link>
               <Link href="/partner" className="hover:text-terracotta">Become a partner</Link>
             </nav>
             <Link
