@@ -1,31 +1,15 @@
 import Link from "next/link";
-
-const categories = [
-  {
-    name: "Cleaning",
-    items: ["House cleaning", "Deep cleaning", "Bathroom & kitchen cleaning"],
-  },
-  {
-    name: "Moving",
-    items: ["Packers & movers", "Packing & unpacking", "Furniture shifting & assembly"],
-  },
-  {
-    name: "Setup & organization",
-    items: ["Kitchen setup", "Wardrobe organization", "Home organization", "Interior setup & decoration"],
-  },
-  {
-    name: "Installation",
-    items: ["Electrical work", "Plumbing", "AC installation", "Geyser installation", "TV installation", "Curtains & blinds"],
-  },
-  {
-    name: "Essentials",
-    items: ["Furniture & appliance sourcing", "Grocery & household essentials"],
-  },
-];
+import { createClient } from "@/lib/supabase/server";
 
 export const metadata = { title: "All services — Settle & Style" };
 
-export default function ServicesPage() {
+export default async function ServicesPage() {
+  const supabase = await createClient();
+  const { data: categories } = await supabase
+    .from("service_categories")
+    .select("id, name, description, services(id, name, slug, base_price)")
+    .order("name");
+
   return (
     <main className="mx-auto max-w-5xl px-5 py-14">
       <h1 className="text-3xl font-semibold tracking-tight mb-2">All services</h1>
@@ -58,14 +42,16 @@ export default function ServicesPage() {
       </section>
 
       <div className="grid sm:grid-cols-2 gap-8">
-        {categories.map((cat) => (
-          <div key={cat.name} className="rounded-2xl border border-black/5 bg-white p-6">
+        {(categories ?? []).map((cat) => (
+          <div key={cat.id} className="rounded-2xl border border-black/5 bg-white p-6">
             <h2 className="font-semibold mb-3">{cat.name}</h2>
             <ul className="space-y-2 text-sm text-charcoal/70">
-              {cat.items.map((item) => (
-                <li key={item} className="flex items-center gap-2">
-                  <span className="h-1.5 w-1.5 rounded-full bg-terracotta" />
-                  {item}
+              {(cat.services ?? []).map((s) => (
+                <li key={s.id}>
+                  <Link href={`/services/${s.slug}`} className="flex items-center gap-2 hover:text-terracotta">
+                    <span className="h-1.5 w-1.5 rounded-full bg-terracotta shrink-0" />
+                    {s.name}
+                  </Link>
                 </li>
               ))}
             </ul>
